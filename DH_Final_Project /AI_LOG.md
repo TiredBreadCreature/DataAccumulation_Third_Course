@@ -24,6 +24,7 @@
 Чтобы пропуски было видно явно, добавьте в код dropna=False:
 
 print(df["classification"].value_counts(dropna=False).head(10))
+
 print(df["medium"].value_counts(dropna=False).head(10))
 
 -
