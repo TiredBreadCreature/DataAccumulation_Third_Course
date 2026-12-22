@@ -44,3 +44,5 @@ df["classification"] = df["classification"].fillna("Не указана")
 print(pd.crosstab(df["department"], df["classification"]))
 
 -
+
+Его исправления действительно были необходимы, чтобы табличка показывала корректные значения и не противоречила самому датасету.
