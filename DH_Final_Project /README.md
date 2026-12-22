@@ -1,14 +1,18 @@
 Финальный проект Исаева Н.
 
 1. Исследовательский вопрос и источники
+
 Исследовательский вопрос:
 Как устроена выдача у музея Метрополитана? На примере того, что в открытом доступе он относит к портретам — как соотносятся жанр, техника, отдел музея и тип объекта у записей,
 найденных по поисковому запросу portrait painting?
 Источники и ссылки:
+
 Сайт музея: https://www.metmuseum.org/ru
 Документация API: https://metmuseum.github.io/
+
 Поисковый эндпоинт:
 https://collectionapi.metmuseum.org/public/collection/v1.1/search
+
 Эндпоинт карточки объекта:
 https://collectionapi.metmuseum.org/public/collection/v1/objects/{objectID}
 
